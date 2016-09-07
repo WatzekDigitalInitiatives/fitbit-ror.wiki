@@ -1,0 +1,37 @@
+## Development Instructions
+
+Install PostgreSQL
+
+    $sudo apt-get update
+    $sudo apt-get install postgresql postgresql-contrib libpq-dev
+
+Give your computer user permission to make PostgreSQL databases
+
+    $ sudo -u postgres -i
+    postgres@host:~$ psql
+    CREATE USER <hostname> with CREATEDB;
+    CREATE ROLE <hostname> LOGIN CREATEDB;
+
+Use `\q` to exit the console and `exit` to exit the postgres account
+
+Clone and download the repo
+
+    git clone https://github.com/WatzekDigitalInitiatives/fitbit-ror.git && cd fitbit-ror
+
+Install the gems
+
+    bundle install
+
+Setup DB
+
+    rake db:create
+    rake db:migrate
+
+Run the Rails app
+
+    rails server
+
+
+
+
+    
