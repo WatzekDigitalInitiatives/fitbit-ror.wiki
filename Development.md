@@ -1,5 +1,7 @@
 ## Development Instructions
 
+**Installation**
+
 Install PostgreSQL
 
     $sudo apt-get update
@@ -17,6 +19,8 @@ Use `\q` to exit the console and `exit` to exit the postgres account
 Clone and download the repo
 
     git clone https://github.com/WatzekDigitalInitiatives/fitbit-ror.git && cd fitbit-ror
+
+**Running the app**
 
 Install the gems
 
