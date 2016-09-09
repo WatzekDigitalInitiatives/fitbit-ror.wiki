@@ -9,7 +9,7 @@ Install PostgreSQL
 
 Give your computer user permission to make PostgreSQL databases
 
-    $ sudo -u postgres -i
+    $sudo -u postgres -i
     postgres@host:~$ psql
     CREATE USER <hostname> with CREATEDB;
     CREATE ROLE <hostname> LOGIN CREATEDB;
