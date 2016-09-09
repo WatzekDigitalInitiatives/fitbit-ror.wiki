@@ -4,12 +4,12 @@
 
 Install PostgreSQL
 
-    $sudo apt-get update
-    $sudo apt-get install postgresql postgresql-contrib libpq-dev
+    sudo apt-get update
+    sudo apt-get install postgresql postgresql-contrib libpq-dev
 
 Give your computer user permission to make PostgreSQL databases
 
-    $sudo -u postgres -i
+    sudo -u postgres -i
     postgres@host:~$ psql
     CREATE USER <hostname> with CREATEDB;
     CREATE ROLE <hostname> LOGIN CREATEDB;
