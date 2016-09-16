@@ -38,6 +38,9 @@ Run the Rails app
 
     rails server
 
+[Basic rails console commands](http://www.giantflyingsaucer.com/blog/?p=1891). Open a new terminal and run the following command to open rails console
+
+    rails c
 
 
 
