@@ -22,13 +22,16 @@ Clone and download the repo
 
 **Running the app**
 
+Pull the latest changes
+
+    git pull
+
 Install the gems
 
     bundle install
 
 Setup DB
 
-    rake db:create
     rake db:migrate
 
 Run the Rails app
