@@ -30,6 +30,10 @@ Install the gems
 
     bundle install
 
+Create DB
+
+    rake db:create
+
 Setup DB
 
     rake db:migrate
